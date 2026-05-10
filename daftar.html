@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Member | SmashHub</title>
+    
+    <link rel="stylesheet" href="style3.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    
+</head>
+<body>
+
+       <body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg"
+    style="background-color: rgba(0, 0, 0, 0.411);">
+    <div class="container-fluid mx-5">
+      <a class="navbar-brand" href="#">Smash<span>Hub</span></a>
+     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link " href="home.html">Home</a>
+          <a class="nav-link " href="jadwal.html">Jadwal</a>
+          <a class="nav-link" href="event.html">Event</a>
+          <a class="nav-link active" href="#">Daftar</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100 py-5">
+        <div class="registration-card shadow-lg">
+            <div class="row g-0">
+                <div class="col-lg-5 d-none d-lg-block side-info">
+                    <div class="p-5 text-white">
+                        <h2 class="fw-bold">Smash<span>Hub</span></h2>
+                        <p class="mt-4">Jadilah bagian dari komunitas bulutangkis paling aktif!</p>
+                        <ul class="list-unstyled mt-5">
+                            <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i> Akses jadwal mabar</li>
+                            <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i> Partner tanding seimbang</li>
+                            <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i> Info turnamen internal</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7 bg-white p-4 p-md-5">
+                    <div class="text-center mb-4">
+                        <h3 class="fw-bold text-dark">Formulir Pendaftaran</h3>
+                        <p class="text-muted">Lengkapi data diri untuk bergabung</p>
+                    </div>
+
+                    <form id="formPendaftaran">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Nama Lengkap</label>
+                            <input type="text" id="nama" class="form-control" placeholder="Masukkan nama" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Nomor WhatsApp</label>
+                            <input type="tel" id="whatsapp" class="form-control" placeholder="0812xxxx" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Level Permainan</label>
+                            <select id="level" class="form-select" required>
+                                <option value="" disabled selected>Pilih level Anda...</option>
+                                <option value="Beginner">Pemula (Baru Main)</option>
+                                <option value="Intermediate">Menengah (Bisa Rally)</option>
+                                <option value="Advanced">Lanjut (Sering Turnamen)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Lokasi Domisili Rt Rw</label>
+                            <input type="text" id="lokasi" class="form-control" placeholder="Kota/Kecamatan" required>
+                        </div>
+                        <a href="konfirmasi.html" class="btn btn-primary btn-lg px-5 shadow-sm rounded-pill">Konfirmasi</a>
+                    </form>
+
+                    <div id="notif" class="mt-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+ <footer class="simple-footer">
+    <div class="footer-content">
+        <p>&copy; 2024 <strong>Smash<span>Hub</span></strong>. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/rskyy.s0" target="_blank" style="text-decoration: none; color: inherit;">
+               Instagram
+            </a>
+            <a onclick="hubungiWA()" style="cursor: pointer; color: #25D366; font-weight: bold; font-size: 12px;">
+               WhatsApp
+            </a>
+        </div>
+    </div>
+ </footer>
+
+
+    <script src="script-gabung.js"></script>
+</body>
+</html>

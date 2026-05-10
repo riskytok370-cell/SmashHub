@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Lomba Bulutangkis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+     <body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg"
+    style="background-color: rgba(0, 0, 0, 0.411);">
+    <div class="container-fluid mx-5">
+      <a class="navbar-brand" href="#">Smash<span>Hub</span></a>
+     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link " href="Home.html"></i>Home</a>
+          <a class="nav-link " href="jadwal.html">Jadwal</a>
+          <a class="nav-link active" href="#"></i>Event</a>
+          <a class="nav-link" href="daftar.html">Daftar</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  
+
+<!-- Header Section -->
+<header class=" text-center ">
+    <div class="container">
+        <h1 class="fw-bold">Event Turna<span class="text-neon">men Badminton</span></h1>
+        <p class="lead">Cari dan daftarkan tim kamu di kompetisi bergengsi tahun 2026.</p>
+    </div>
+</header>
+
+<!-- Filter Section -->
+<nav class="container my-4 text-center">
+    <div class="btn-group" role="group" aria-label="Filter Lomba">
+        <button type="button" class="btn btn-outline-primary active" onclick="filterSelection('all', event)">Semua Event</button>
+        <button type="button" class="btn btn-outline-primary" onclick="filterSelection('open', event)">Open</button>
+        <button type="button" class="btn btn-outline-primary" onclick="filterSelection('junior', event)">Junior</button>
+        <button type="button" class="btn btn-outline-primary" onclick="filterSelection('internal', event)">Internal</button>
+    </div>
+</nav>
+
+<!-- Event List -->
+<main class="container mb-5">
+    <div class="row g-4" id="eventContainer">
+        
+        <!-- Card 1 -->
+        <div class="col-md-4 filter-item open">
+            <div class="card h-100 card-event">
+                <span class="badge bg-primary badge-category">Open</span>
+                <img src="https://i.pinimg.com/1200x/59/ba/ec/59baec49eaf588e176aa2697c285a265.jpg" class="card-img-top" alt="Tournament">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Mojokerto Open 2026</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>12 - 15 Juni 2026<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>GOR Seni, Kota mojokerto
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Rp 75.000.000</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="" class="btn btn-primary w-100">Daftar Sekarang</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 filter-item junior">
+            <div class="card h-100 card-event">
+                <span class="badge bg-info text-dark badge-category">Junior</span>
+                <img src="https://images.unsplash.com/photo-1521537634581-0dced2fee2ef?auto=format&fit=crop&q=80&w=500" class="card-img-top" alt="Junior">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Kejurnas U-19</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>20 - 25 Juli 2026<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>Istora Senayan, Jakarta
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Beasiswa Atlet</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="#" class="btn btn-primary w-100">Daftar Sekarang</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4 filter-item internal">
+            <div class="card h-100 card-event">
+                <span class="badge bg-secondary badge-category">Internal</span>
+                <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&q=80&w=500" class="card-img-top" alt="Internal">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Club Fun Match</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>Minggu Ini<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>PB Tangkas, Bandung
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Merchandise</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="#" class="btn btn-primary w-100">Ikuti</a>
+                </div>
+            </div>
+        </div>
+
+        <!--card 4-->
+        <div class="col-md-4 filter-item internal">
+            <div class="card h-100 card-event">
+                <span class="badge bg-secondary badge-category">Internal</span>
+                <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&q=80&w=500" class="card-img-top" alt="Internal">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Club Fun Match</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>Minggu Ini<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>PB Tangkas, Bandung
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Merchandise</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="#" class="btn btn-primary w-100">Ikuti</a>
+                </div>
+            </div>
+        </div>
+
+        <!--card 5-->
+        <div class="col-md-4 filter-item internal">
+            <div class="card h-100 card-event">
+                <span class="badge bg-secondary badge-category">Internal</span>
+                <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&q=80&w=500" class="card-img-top" alt="Internal">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Club Fun Match</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>Minggu Ini<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>PB Tangkas, Bandung
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Merchandise</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="#" class="btn btn-primary w-100">Ikuti</a>
+                </div>
+            </div>
+        </div>
+
+        <!--card 6-->
+        <div class="col-md-4 filter-item internal">
+            <div class="card h-100 card-event">
+                <span class="badge bg-secondary badge-category">Internal</span>
+                <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&q=80&w=500" class="card-img-top" alt="Internal">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary">Club Fun Match</h5>
+                    <p class="card-text text-muted small mb-2">
+                        <i class="bi bi-calendar-event me-2"></i>Minggu Ini<br>
+                        <i class="bi bi-geo-alt-fill me-2"></i>PB Tangkas, Bandung
+                    </p>
+                    <h6 class="text-success fw-bold">Prize: Merchandise</h6>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                    <a href="#" class="btn btn-primary w-100">Ikuti</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+
+<!-- Section Pendaftaran -->
+<section class="registration-section">
+    <div class="container">
+        <div class="registration-card shadow-lg">
+            <div class="row g-0">
+                <!-- Sisi Kiri: Informasi/Gambar -->
+                <div class="col-lg-5 d-none d-lg-block registration-bg">
+                    <div class="overlay-text">
+                        <h3>Siapkan Smash Terbaikmu!</h3>
+                        <p>Daftarkan dirimu atau timmu sekarang dan jadilah juara di turnamen bergengsi tahun 2026.</p>
+                         </div>
+                </div>
+                
+                <!-- Sisi Kanan: Form -->
+                <div class="col-lg-7 p-5">
+                    <h2 class="fw-bold mb-4">Formulir <span class="text-primary">Pendaftaran</span></h2>
+                    <form id="lombaForm">
+                        <div class="mb-3">
+                            <label class="form-label">Nama Lengkap Peserta / Tim</label>
+                            <input type="text" class="form-control" id="nama" placeholder="Contoh: Smashers Club" required>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Pilih Event</label>
+                                <select class="form-select" id="event" required>
+                                    <option value="" selected disabled>Pilih Turnamen</option>
+                                    <option value="mojokerto">Mojokerto Open 2026</option>
+                                    <option value="kejurnas">Kejurnas U-19</option>
+                                    <option value="internal">Club Fun Match</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Kategori</label>
+                                <select class="form-select" id="kategori" required>
+                                    <option value="tunggal">Tunggal (Pa/Pi)</option>
+                                    <option value="ganda">Ganda (Pa/Pi/Campuran)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Nomor WhatsApp Aktif</label>
+                            <input type="tel" class="form-control" id="wa" placeholder="08123456789" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="terms" required>
+                                <label class="form-check-label" for="terms">
+                                    Saya menyetujui syarat dan ketentuan turnamen.
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold shadow">DAFTAR SEKARANG</button>
+                    </form>
+                    <div id="responseMessage" class="mt-3 text-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <footer class="simple-footer">
+    <div class="footer-content">
+        <p>&copy; 2024 <strong>Smash<span>Hub</span></strong>. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/rskyy.s0" target="_blank" style="text-decoration: none; color: inherit;">
+               Instagram
+            </a>
+            <a onclick="hubungiWA()" style="cursor: pointer; color: #25D366; font-weight: bold; font-size: 12px;">
+               WhatsApp
+            </a>
+        </div>
+    </div>
+    </footer>
+
+
+<!-- Bootstrap Bundle JS (Internal Bootstrap logic) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
